@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#020617">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Patrimonio Famigliare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="manifest" href="manifest.json">
+    <style>
+        body { background-color: #020617; margin: 0; }
+        input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(1); }
+        input[type="number"]::-webkit-inner-spin-button,
+        input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+        input[type="number"] { -moz-appearance: textfield; }
+        .fade-in { animation: fadeIn 0.2s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="text-white min-h-screen">
+    <div id="app" class="max-w-lg mx-auto px-4 py-6 pb-24 min-h-screen flex flex-col justify-center items-center">
+        <div class="text-slate-500 text-sm uppercase tracking-widest font-bold">Caricamento...</div>
+    </div>
+
+    <!-- Tutta la logica App è qui -->
+    <script src="app.js"></script>
+</body>
+</html>
